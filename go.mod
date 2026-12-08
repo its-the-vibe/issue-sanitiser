@@ -1,6 +1,6 @@
 module github.com/its-the-vibe/issue-sanitiser
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/microsoft/copilot-sdk/go/v2 v2.0.9
