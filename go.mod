@@ -3,7 +3,7 @@ module github.com/its-the-vibe/issue-sanitiser
 go 1.27.5
 
 require (
-	github.com/microsoft/copilot-sdk/go/v2 v2.0.12
+	github.com/microsoft/copilot-sdk/go/v2 v2.0.13
 	google.golang.org/genai v1.82.0
 )
 
