@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/microsoft/copilot-sdk/go/v2 v2.0.14
-	google.golang.org/genai v1.82.0
+	google.golang.org/genai v1.83.0
 )
 
 require (
